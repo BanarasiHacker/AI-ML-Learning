@@ -1,2 +1,2 @@
 # AI-ML-Learning
-My AI-Ml learning using various sources and books
+My AI-ML learning using various sources and books which involves topics of DS,AI and ML
